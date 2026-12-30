@@ -47,7 +47,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data/figure_data.json"
 DEFAULT_OUTDIR = ROOT / "reproduced_figures"
 os.environ.setdefault("SOURCE_DATE_EPOCH", "1798588800")
-TWOMOV_FROZEN_V24 = {
+TWOMOV_REFERENCE_IDS = {
     "F2-TWOMOV-alpha": "0.06335550611889484",
     "F2-TWOMOV-beta": "0.06335551648006624",
     "F2-TWOMOV-diff": "-1.0361171393080681e-08",
@@ -592,7 +592,7 @@ def validate_fig2_d_closure(data):
     difference is therefore rejected before any vector output is written.
     """
     rows_list = data["fig2"]["two_moving"]
-    if len(rows_list) != 3 or {r["id"] for r in rows_list} != set(TWOMOV_FROZEN_V24):
+    if len(rows_list) != 3 or {r["id"] for r in rows_list} != set(TWOMOV_REFERENCE_IDS):
         raise SystemExit("Fig2d two-moving row IDs/count drift")
     rows = {r["id"]: r for r in rows_list}
     ra_raw = rows["F2-TWOMOV-alpha"]["raw_value"]

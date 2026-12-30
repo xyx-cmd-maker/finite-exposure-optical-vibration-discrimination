@@ -1,6 +1,11 @@
 # Equal additive information and unequal minimax risks in finite-exposure optical vibration discrimination
 
-**Authors:** Ziming Zeng, Yuxuan Xia, Enyang Gao, Yuxuan Tu
+**Authors (in order):**
+
+- Ziming Zeng — affiliation 1
+- Yuxuan Xia — affiliation 1; sole corresponding author
+- Enyang Gao — affiliation 2
+- Yuxuan Tu — affiliation 1
 
 **Affiliations**
 
@@ -20,6 +25,7 @@ This repository contains the numerical source data, Python analysis code, and ve
 | `code/model.py` | High-precision optical moments, two-bucket count means, Fisher information, affinity, and Hellinger-distance calculations |
 | `code/render_main_figures.py` | Generates Figures 1 and 2 from `data/figure_data.json` |
 | `code/make_fig_s1.py` | Recomputes Figure S1 from the stored per-batch decision records and generates the figure |
+| `code/check_model.py` | Checks the analytic model against the stored constants, baselines, and bucket contrasts |
 | `code/figure_style.py` | Shared plotting style |
 | `data/figure_data.json` | Source values for Figures 1 and 2 and Table 1 |
 | `data/csv/` | Tabular extracts of the same figure and table data |

@@ -26,7 +26,7 @@ Convenience CSV extracts:
 
 ## `FigS1_points.csv`
 
-The 32 values shown in Figure S1, with their simultaneous Clopper–Pearson intervals. Panel `a` reports differences between maxima of the fixed marginal-likelihood rule; panel `b` reports miss rates at four selected phases for M = 200. The column `source_indices_0based` identifies the corresponding state rows in the `.npz` files.
+The 32 values shown in Figure S1, with their simultaneous Clopper–Pearson intervals. Panel `a` reports differences between maxima of the fixed marginal-likelihood rule; panel `b` reports miss rates at eight onset phases for M = 200. The column `source_indices_0based` identifies the corresponding state rows in the `.npz` files.
 
 ## `decision_bits_m*.npz`
 
