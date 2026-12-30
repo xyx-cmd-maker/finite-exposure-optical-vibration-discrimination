@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+reproduced/
+reproduced_figures/
+.DS_Store
+Thumbs.db
